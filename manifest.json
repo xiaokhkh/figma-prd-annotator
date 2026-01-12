@@ -1,0 +1,9 @@
+{
+  "name": "PRD Annotation Generator",
+  "id": "prd-annotation-generator",
+  "api": "1.0.0",
+  "main": "dist/code.js",
+  "ui": "dist/ui/index.html",
+  "editorType": ["figma"],
+  "permissions": []
+}

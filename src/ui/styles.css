@@ -1,0 +1,174 @@
+:root {
+  color-scheme: light;
+  font-family: "Space Grotesk", "Segoe UI", sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #141414;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top left, #fff1e7, #f6f1ff 45%, #eef4ff 100%);
+}
+
+#root {
+  padding: 16px;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.header p {
+  margin: 4px 0 0;
+  color: #444;
+  font-size: 12px;
+}
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #eadfd4;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 6px 16px rgba(20, 20, 20, 0.06);
+}
+
+.panel h2 {
+  margin: 0 0 8px;
+  font-size: 14px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.field span {
+  font-size: 12px;
+  color: #333;
+}
+
+.field small {
+  color: #666;
+}
+
+textarea,
+input,
+select {
+  border: 1px solid #d7c7b7;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font: inherit;
+  background: #fffdf9;
+}
+
+textarea:focus,
+input:focus,
+select:focus {
+  outline: 2px solid #f0b37e;
+  border-color: #f0b37e;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  background: #ff8a3d;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button.ghost {
+  background: #fff3e6;
+  color: #673a1a;
+}
+
+.alert {
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.alert.error {
+  background: #ffe6e6;
+  border: 1px solid #ffb6b6;
+}
+
+.alert.warn {
+  background: #fff7e6;
+  border: 1px solid #ffd08a;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.list li {
+  border: 1px solid #efe3d6;
+  padding: 8px;
+  border-radius: 8px;
+  background: #fffaf5;
+}
+
+.list-title {
+  font-weight: 600;
+}
+
+.list-meta {
+  color: #666;
+  font-size: 12px;
+}
+
+.empty {
+  color: #666;
+  font-size: 12px;
+  padding: 6px 0;
+}
+
+.progress {
+  font-size: 12px;
+  color: #5a3516;
+  margin-bottom: 6px;
+}
